@@ -2,6 +2,9 @@ GitHub
 Git Clone "" (pulls down the http from GitHub URL + git)
 Commit = Git Comment -p "This is a Comment"
 
+Pull Request = Merge a Branch
+Push Request = update to Master branch or Sub-branch
+
 
 
 
